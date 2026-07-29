@@ -1,0 +1,67 @@
+
+
+```markdown
+# HeatSafe AI
+Final project for the Building AI course
+
+## Summary
+HeatSafe AI is a mobile application that predicts heatstroke and heat exhaustion risk for outdoor workers in the UAE. By combining real-time weather data, work schedules, and wearable health data, the app provides personalized risk scores and sends immediate alerts with safety recommendations to prevent heat-related illnesses.
+
+## Background
+**Problems this idea solves:**
+* Outdoor workers in the UAE face temperatures above 45°C for 5+ months per year
+* Heatstroke and dehydration are leading causes of workplace incidents in construction and delivery jobs
+* Current safety measures rely on fixed break times instead of individual risk
+
+**How common is this problem:**
+Very common. Over 500,000 outdoor workers in the UAE are exposed to extreme heat daily from May to September. The UAE Ministry of Human Resources enforces a midday work ban, but risk remains before and after those hours.
+
+**Personal motivation:**
+I live in Abu Dhabi and see delivery riders and construction workers working in intense heat every day. I want to use AI to make their work safer and reduce preventable hospitalizations.
+
+**Why this topic is important:**
+With climate change increasing heat waves, proactive AI tools are needed to provide personalized, real-time protection and help companies comply with UAE labor safety laws.
+
+## How is it used?
+1. A worker wears a smartwatch or connects health data to the HeatSafe AI app
+2. The app collects real-time weather data from the UAE National Center of Meteorology
+3. The AI model calculates a personal risk score every 15 minutes
+4. If risk is High or Critical, the worker and supervisor get an alert: "Take a 10-minute break in shade and drink water"
+5. A company dashboard shows team risk levels to plan safer shifts
+
+**Users:** Outdoor workers, construction companies, delivery platforms, safety officers  
+**Context of use:** Construction sites, delivery routes, and farms in the UAE. Mainly used May-September.
+
+## Data sources and AI methods
+**Data sources:**
+* UAE National Center of Meteorology API - temperature, humidity, UV index, wind
+* Wearable device data - heart rate, body temperature
+* Work schedule data - shift times, break times
+* Public health datasets from WHO and OSHA
+
+**AI techniques:**
+* **Classification model**: Predicts risk level: Low / Medium / High / Critical
+* **Time-series forecasting**: Predicts risk 1-2 hours ahead using weather forecasts
+* **Anomaly detection**: Flags unusual spikes in heart rate or body temperature
+
+## Challenges
+**What this project does NOT solve:**
+* It cannot prevent heat illness if a worker ignores alerts
+* It does not replace medical professionals
+* It requires workers to have access to a smartphone and wearable device
+
+**Limitations:**
+* Accuracy depends on quality of wearable sensors
+* Battery life of devices can be limited in extreme heat
+* Data connectivity may be limited on remote construction sites
+* Health data must be encrypted and stored securely
+
+**Ethical considerations:**
+Worker privacy is critical. Data should only be used for safety purposes, not for surveillance or punishment. Worker consent and data anonymization are required.
+
+## Acknowledgments
+* Inspiration: UAE Ministry of Human Resources Midday Work Ban
+* Weather data: National Center of Meteorology, UAE
+* Course template: Elements of AI - Building AI course
+```
+
